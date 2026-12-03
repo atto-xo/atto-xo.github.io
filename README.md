@@ -63,3 +63,10 @@ tools/rust-bootstrap/       Preserved repository validation helper
 - [Conformance tests](https://github.com/atto-xo/atto-xo-conformance-tests) (may require access)
 
 **Financial risk disclosure:** This is an in-development research product, not investment advice or an offer of live brokerage execution. Trading can result in loss of capital.
+
+## Cross-organization finance collaboration
+
+- **Design peer:** [atto-holdings.github.io](https://github.com/atto-holdings/atto-holdings.github.io). Compare public descriptions, research-versus-regulated-service boundaries and transparent readiness statements.
+- **Local integration:** Use the related repositories and ownership boundaries above as planned contracts, not as proof of existing imports.
+- **[Questor Ledger](https://github.com/questor-ledger):** candidate for a design comparison; inventory and interfaces remain unverified.
+- **Evidence:** Exchange reviewed synthetic fixtures and versioned contracts only, with source revisions, negative cases and executed results. Do not exchange customer records, secrets, licensed feeds or balance access. Collaboration is proposed, not implemented or production-qualified.
