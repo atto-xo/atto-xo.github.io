@@ -1,0 +1,23 @@
+define module site_contract as
+  // Public-site link policy: every href must resolve inside the site root.
+
+  pub fnc is_safe_site_path(segment_count: int, escapes_root: bool, is_absolute: bool): bool {
+    if segment_count <= 0; do return false; fi
+    if is_absolute; do return false; fi
+    if escapes_root; do return false; fi
+    return true;
+  }
+
+  pub fnc page_is_linkable(depth: int): bool {
+    // Depth is measured from the site root; negative depth is unreachable.
+    if depth < 0; do return false; fi
+    return true;
+  }
+
+  pub fnc release_note_is_visible(version: int, draft: bool): bool {
+    // Draft notes are never linked from the public site.
+    if draft; do return false; fi
+    if version <= 0; do return false; fi
+    return true;
+  }
+end
